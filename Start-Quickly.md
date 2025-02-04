@@ -41,8 +41,8 @@ python SetupWizard.pyw
 
 如果您是 Linux 用户，请在程序根目录处打开终端，运行
 ```shell
-chmod +x ./lgr
-./lgr
+chmod +x ./Lagrange.OneBot
+./Lagrange.OneBot
 ```
 2. 启动主程序
 
