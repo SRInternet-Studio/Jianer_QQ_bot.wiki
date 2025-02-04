@@ -31,9 +31,9 @@ Manage＿User 可以使用 runcommand 功能执行命令，可以检索有权限
 ## Super＿User
 超级用户组。在 原生 简儿中，如果您是 Super＿User 成员，在QQ群中发送 -帮助，你会发现你与 Manage＿User 的不同之处：
 ```
-2. -管理 M (QQ号，必填) —> 为用户添加 Manage_User 权限
-3. -管理 S (QQ号，必填) —> 为用户添加 Super_User 权限
-4. -删除管理 (QQ号，必填) —> 删除这个用户的全部权限
+    2. -管理 M (QQ号，必填) —> 为用户添加 Manage_User 权限
+    3. -管理 S (QQ号，必填) —> 为用户添加 Super_User 权限
+    4. -删除管理 (QQ号，必填) —> 删除这个用户的全部权限
 ```
 Super＿User 除了拥有与 Manage＿User 完全相同的权力之外，还可以编辑其他有权限的用户，为其他人添加或删除 Manage＿User 或 Super＿User 权限，也可以 runcommand 执行命令。
 
