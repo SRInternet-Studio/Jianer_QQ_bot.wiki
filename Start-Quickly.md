@@ -15,7 +15,20 @@ pip install -r requirements.txt
 ```shell
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
-3. **配置设置**
+
+3. 安装 **VC++**
+
+有一些用户的系统中可能没有 ```Visual C++ Redistributable``` 会导致 PySide6 报错：
+
+```
+from Shiboken6.Shiboken import
+ImportError: DLL load failed while importing Shiboken: 找不到指定的模块
+```
+
+可以通过 [安装 Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) 解决此类问题。
+请注意，如果您的电脑中已经安装 ```Visual C++ Redistributable``` ，则无需重复安装或修复。
+
+4. **配置设置**
 启动设置向导
 ```shell
 python SetupWizard.pyw
