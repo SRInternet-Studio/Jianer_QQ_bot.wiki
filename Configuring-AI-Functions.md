@@ -22,7 +22,7 @@ pip install openai>=1.60.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 **2. 填写 API Key**
 
-你需要 API Key 才能正常使用 ChatGPT 。我们使用了国内的中转 API 提供商提供的 ChatGPT 中转 API，因此用户无需挂上代理。
+你需要 API Key 才能正常使用 ChatGPT 。我们使用了国内的中转 API 提供商提供的 ChatGPT 中转 API，因此用户******无需挂上代理******。
 
 同时，我们的中转 API 提供商正在发放免费的 API Key ，您可以  [在这里直接免费获取](https://github.com/popjane/free_chatgpt_api) 。
 
