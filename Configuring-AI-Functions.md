@@ -8,6 +8,11 @@
 pip show openai
 ```
 
+如果已经安装，但是版本号小于 1.60.2 ，可以通过以下命令更新 OpenAI 库：
+```shell
+pip install --upgrade openai>=1.60.2 
+```
+
 如果提示 Error 可以通过以下命令安装 OpenAI 库：
 ```shell
 pip install openai>=1.60.2 
@@ -33,7 +38,32 @@ pip install openai>=1.60.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
 成功应用设置后，你就可以开启你的 ChatGPT 畅聊之旅啦！
 
 ## 配置 Google Gemini
-**1. 挂上代理**
+**1. 完成安装环境**
+
+确保已经安装 google-generativeai 库，可以在终端中输入以下命令以检查可用性：
+```shell
+pip show google-generativeai
+```
+
+如果已经安装，但是版本号不是 0.7.2 ，可以通过以下命令替换 google-generativeai 库：
+```shell
+pip uninstall google-generativeai
+pip install google-generativeai==0.7.2
+```
+
+如果提示 Error 可以通过以下命令安装 google-generativeai 库：
+```shell
+pip install google-generativeai==0.7.2
+```
+
+如果提示网络问题，请使用镜像安装：
+```shell
+pip install google-generativeai==0.7.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
+
+安装完成后即已经完成安装环境。
+
+**2. 挂上代理**
 
 简儿使用 Google 官方的 ```google-generativeai``` 库进行对话，因此在**中国大陆**的用户必须使用代理才能正常连接 Google Gemini 服务。
 
@@ -41,7 +71,7 @@ pip install openai>=1.60.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 因为代理造成的任何问题我们概不负责。
 
-**2. 获取 API Key**
+**3. 获取 API Key**
 
 1. **登录 Google 账户**
 
@@ -87,7 +117,7 @@ pip install openai>=1.60.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 一定要谨记将此 API 密钥存储在安全的位置，以防止未经授权的访问。
 
-**3. 填写 API Key**
+**4. 填写 API Key**
 
 获取到 API Key 之后，在 ```SetupWizard.pyw``` 中的 “AI 设置” 页面填写
 
