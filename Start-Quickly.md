@@ -29,10 +29,13 @@ ImportError: DLL load failed while importing Shiboken: 找不到指定的模块
 请注意，如果您的电脑中已经安装 ```Visual C++ Redistributable``` ，则无需重复安装或修复。
 
 4. **配置设置**
+
 启动设置向导
+
 ```shell
 python SetupWizard.pyw
 ```
+
 然后，打开 **核对并应用设置** 页面，点击 **应用** ，看到页面标题显示 “已成功保存” 即表面设置核验无问题，并已经保存。
 
 若出现错误，请浏览下方的设置内容文本框找到报错详细信息，并根据报错提示修改您的配置。
