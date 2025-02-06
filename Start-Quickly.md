@@ -1,5 +1,5 @@
 # 快速开始
-理论上全平台通用, 安装了 Python >= **3.9** 即可 (建议: **3.10+**)
+理论上全平台通用, 安装了 [Python](https://www.python.org) >= **3.9** 即可 (建议: **3.10+**)
 ## 部署
 1. Clone 本仓库 (建议先 Fork / Use this template)
 
@@ -18,7 +18,7 @@ pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 3. 安装 **VC++**
 
-有一些用户的系统中可能没有 ```Visual C++ Redistributable``` 会导致 PySide6 报错：
+有一些用户的 Windows 系统中可能没有 ```Visual C++ Redistributable``` 会导致 PySide6 报错：
 
 ```
 from Shiboken6.Shiboken import
@@ -26,7 +26,8 @@ ImportError: DLL load failed while importing Shiboken: 找不到指定的模块
 ```
 
 可以通过 [安装 Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) 解决此类问题。
-请注意，如果您的电脑中已经安装 ```Visual C++ Redistributable``` ，则无需重复安装或修复。
+
+请注意，如果您的电脑系统是 Linux 或已经安装 ```Visual C++ Redistributable``` ，则无需重复安装或修复。
 
 4. **配置设置**
 
