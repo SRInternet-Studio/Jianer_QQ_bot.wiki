@@ -62,4 +62,4 @@ async def on_message(event, actions, Manager, Segments):
 
 ### 参数传入
 
- ```async def on_message()``` 函数可以接受很多参数，
+ ```async def on_message()``` 函数可以接受很多参数，各种各样的参数说明详见 [Variables.md](https://github.com/SRInternet-Studio/Jianer_QQ_bot/blob/NEXT-PREVIEW/Variables.md) 
