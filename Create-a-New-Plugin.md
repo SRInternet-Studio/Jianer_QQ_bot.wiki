@@ -62,4 +62,35 @@ async def on_message(event, actions, Manager, Segments):
 
 ### 参数传入
 
- ```async def on_message()``` 函数可以接受很多参数，各种各样的参数说明详见 [Variables.md](https://github.com/SRInternet-Studio/Jianer_QQ_bot/blob/NEXT-PREVIEW/Variables.md) 
+ ```async def on_message()``` 函数可以接受很多参数，各种各样的参数说明详见 [*Variables.md*](https://github.com/SRInternet-Studio/Jianer_QQ_bot/blob/NEXT-PREVIEW/Variables.md) 
+
+直接将想要被传入的参数填写在函数的括号内即可，例如 ```async def on_message(event, actions, Manager, Segments)```
+
+### 实现插件
+```python
+await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Text("Hello, world! 🌍")))
+```
+
+* ```actions.send()``` ：发送一条内容
+
+* ```event.group_id``` ：获取发送消息的用户所在的群号码
+
+* ```Manager.Message``` ：一个消息内容
+
+* ```Segments.Text``` ：一段纯文本消息
+
+恭喜你，你已经实现了自己的第一个插件！快去试试吧～
+
+## 2. 拓展知识
+### 永久触发插件
+
+**永久触发插件** 是指无论用户发任何消息，该插件都会收到事件并被触发。
+
+如果你想要做一个 **永久触发插件** ，仅需将改动一个值
+
+```python
+TRIGGHT_KEYWORD = "Any"
+```
+
+可以看到，示例的插件将 **TRIGGHT_KEYWORD** 设置为了 ```Any``` ，只要用户发送了新消息，插件每一次都会被立刻执行了
+
