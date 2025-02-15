@@ -69,6 +69,8 @@ async def on_message(event, actions, Manager, Segments):
 ### 实现功能
 ```'actions'```：行动，用于操作机器人执行一系列操作。
 
+```'event'```：当前已被触发的消息事件类型及事件内容。
+
 举例：发送消息
 ```python
 await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Text("Hello, world! 🌍")))
@@ -82,7 +84,7 @@ await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Tex
 
 * ```Segments.Text``` ：一段纯文本消息
 
-```'actions'``` 还可以实现许许多多的功能，它继承于 **OneBot v11** 框架，你可以[在这里](https://github.com/botuniverse/onebot-11/blob/master/api/public.md)找到它的更多有趣用法。
+```'actions'``` 和 ```'event'``` 还可以实现许许多多的功能，它继承于 **OneBot v11** 框架，你可以在[这里](https://github.com/botuniverse/onebot-11/blob/master/api/public.md)找到 ```'actions'``` 的更多有趣用法，可以在[这里](https://github.com/botuniverse/onebot-11/blob/master/event/README.md)找到 ```'event'``` 的更多详细信息。
 
 恭喜你，你已经实现了自己的第一个插件！快去试试吧～
 
