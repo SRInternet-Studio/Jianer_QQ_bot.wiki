@@ -66,7 +66,10 @@ async def on_message(event, actions, Manager, Segments):
 
 直接将想要被传入的参数填写在函数的括号内即可，例如 ```async def on_message(event, actions, Manager, Segments)```
 
-### 实现插件
+### 实现功能
+```'actions'```：行动，用于操作机器人执行一系列操作。
+
+举例：发送消息
 ```python
 await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Text("Hello, world! 🌍")))
 ```
@@ -78,6 +81,8 @@ await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Tex
 * ```Manager.Message``` ：一个消息内容
 
 * ```Segments.Text``` ：一段纯文本消息
+
+```'actions'``` 还可以实现许许多多的功能，它继承于 **OneBot v11** 框架，你可以[在这里](https://github.com/botuniverse/onebot-11/blob/master/api/public.md)找到它的更多有趣用法。
 
 恭喜你，你已经实现了自己的第一个插件！快去试试吧～
 
@@ -92,5 +97,6 @@ await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Tex
 TRIGGHT_KEYWORD = "Any"
 ```
 
-可以看到，示例的插件将 **TRIGGHT_KEYWORD** 设置为了 ```Any``` ，只要用户发送了新消息，插件每一次都会被立刻执行了
+可以看到，将 **TRIGGHT_KEYWORD** 设置为了 ```Any``` ，**每一次**只要用户发送了新消息，插件都会被立刻执行。
 
+**请注意，这样的插件不会显示在帮助消息中。**
