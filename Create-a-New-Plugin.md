@@ -131,10 +131,11 @@ from Hyper import Configurator
 Configurator.cm = Configurator.ConfigManager(Configurator.Config(file="config.json").load_from_file()) #加载配置文件
 
 TRIGGHT_KEYWORD = "Any"
-HELP_MESSAGE = f"{Configurator.cm.get_cfg().others["reminder"]}你好，世界 —> 仅仅就是一句 Hello world 🤔？" # reminder 是机器人的触发关键词
+EXPECTED_VALUE = f"{Configurator.cm.get_cfg().others["reminder"]}你好，世界" # reminder 是机器人的触发关键词
+HELP_MESSAGE = f"{EXPECTED_VALUE} —> 仅仅就是一句 Hello world 🤔？"
 async def on_message(event, actions, Events, Manager, Segments):
     if isinstance(event, Events.PrivateMessageEvent): #假设 PrivateMessageEvent 私聊事件 是你想要被触发的事件
-        if str(event.message) = "你好，世界": #如果用户发送的消息内容是 “你好，世界”
+        if str(event.message) = EXPECTED_VALUE: #如果用户发送的是 触发关键词 + “你好，世界”
            await actions.send(group_id=event.group_id, message=Manager.Message(Segments.Text("Hello, world! 🌍")))
            return True #此行可选
 ```
