@@ -74,7 +74,7 @@ python SetupWizard.pyw
             "Microsoft.Hosting.Lifetime": "Information"
         }
     },
-    "SignServerUrl": "http://106.54.14.24:8084/api/sign/30366",
+    "SignServerUrl": "https://sign.lagrangecore.org/api/sign/30366",
     "SignProxyUrl": "",
     "MusicSignServerUrl": "",
     "Account": {
@@ -118,14 +118,14 @@ python SetupWizard.pyw
     ],
     "Connection": {
       "mode": "FWS",
-      "host": "0.0.0.0",
+      "host": "127.0.0.1",
       "port": 5004,
-      "listener_host": "0.0.0.0",
+      "listener_host": "127.0.0.1",
       "listener_port": 5003,
       "retries": 5,
       "satori_token": ""
     },
-    "Log_level": "INFO",
+    "Log_level": "DEBUG",
     "protocol": "OneBot",
     "Others": {
       "gemini_key": "",
