@@ -219,7 +219,8 @@ python main.py
 看到 ℹ️ INFO 成功建立连接 的日志，即表明与协议端对接成功。
 
 # ↑↓↑↓（舞萌断网音） 如何使用另一个协议端
-有些人可能会遇到 **Lagrange.OneBot**无法正常登录的问题，届时可以使用**NapCatQQ**
+有些人可能会遇到 **Lagrange.OneBot**无法正常登录的问题，届时可以使用**NapCatQQ**进行账号的登录与对接
+
 请看[NapCatQQ使用教程](https://github.com/SRInternet-Studio/Jianer_QQ_bot/wiki/NapCatQQ%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
 ℰ𝓃𝒿ℴ𝓎 It!
