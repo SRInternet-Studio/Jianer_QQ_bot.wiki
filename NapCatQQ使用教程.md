@@ -1,5 +1,5 @@
 # NapCatQQ使用教程
-**第一步!下载NapCatQQ！**
+##  **第一步!下载NapCatQQ！**
 
 如果你是Windows/Windows Server用户：
 
@@ -24,7 +24,7 @@ curl -o napcat.sh https://github.moeyy.xyz/https://raw.githubusercontent.com/Nap
 
 ***
 
-**第二步! 开启NapCatQQ！**
+## **第二步! 开启NapCatQQ！**
 
 如果你是Windows/Windows Server用户：
 1. 点击 NapCatInstaller.exe 等待自动化配置
@@ -52,7 +52,7 @@ sudo bash napcat.sh
 
 ***
 
-**最后一步! 配置NapCatQQ！**
+## **最后一步! 配置NapCatQQ！**
 
 打开http://localhost:6099 (如在服务器上部署请把localhost更换成你的ip地址)
 
