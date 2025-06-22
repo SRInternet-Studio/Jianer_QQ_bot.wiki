@@ -39,7 +39,7 @@ curl -o napcat.sh https://github.moeyy.xyz/https://raw.githubusercontent.com/Nap
 执行
 
 ```
-sudo .\launcher.sh
+sudo .\launcher.sh(或按照安装脚本提示操作)
 ```
 
 如果你是无桌面Linux用户（Linux Server）：
@@ -47,7 +47,7 @@ sudo .\launcher.sh
 请在终端中执行
 
 ```
-sudo .\launcher.sh
+sudo .\launcher.sh(或按照安装脚本提示操作)
 ```
 
 ***
