@@ -67,6 +67,8 @@ sudo .\launcher.sh(或按照安装脚本提示操作)
 添加一个_**`Websocket服务器`**_（配置如图所示，名称可自行更改）
 ![image](https://github.com/user-attachments/assets/2c285fb3-a414-4ffd-be8c-c3e9fa62c979)
 
+(如果你是Windows服务器请使用127.0.0.1这个地址)
+
 
 ***
 
