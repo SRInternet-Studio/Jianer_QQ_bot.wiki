@@ -2,7 +2,7 @@
 理论上全平台通用。针对不同的发行版，你需要选择不同的 [Python](https://www.python.org) 版本。
 
 - 简儿2 或 简儿3：Python >= **3.9** 即可 (建议: **3.10+**)
-- 简儿 NEXT 3 等带有 NEXT 字样的版本：Python >= **3.11** 即可 (建议: **3.12+**)
+- 简儿 NEXT 3 等带有 NEXT 字样的版本：Python > **3.11** 即可 (建议: **3.12+**)
 
 ## 部署
 1. Clone 本仓库 (建议先 Fork / Use this template)
