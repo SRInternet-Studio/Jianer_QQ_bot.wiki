@@ -4,6 +4,6 @@
 
 在这里快速地学习了解，配置和使用 简儿 吧！(｡･ω･｡)ﾉ♡
 
-[!important]
+[!IMPORTANT]
 >
 >本wiki只适用于Jianer Next3
