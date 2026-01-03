@@ -41,7 +41,7 @@ ImportError: DLL load failed while importing Shiboken: 找不到指定的模块
 
 > [!NOTE]
 > 
-> 本仓库部分 Preview 分支可能没有设置向导 ```SetupWizard.pyw``` ，可能是因为其更新频率远远快与 main 分支。如果你没有在分支的文件内容中发现 ```SetupWizard.pyw``` ，则[本节](#图形化配置)内容不适用于此分支。请前往[手动配置](#手动配置)章节按照指定顺序和操作编辑配置文件，完成配置。
+> 本仓库部分 Preview 分支可能没有设置向导 ```SetupWizard.pyw``` ，Dev分支永远不会有设置向导，可能是因为其更新频率远远快与 main 分支。如果你没有在分支的文件内容中发现 ```SetupWizard.pyw``` ，则[本节](#图形化配置)内容不适用于此分支。请前往[手动配置](#手动配置)章节按照指定顺序和操作编辑配置文件，完成配置。
 
 启动设置向导
 
